@@ -7,3 +7,9 @@ Uses: Esp8266 (Lolin)
 - D2 (GPIO4) connected to the red light by a relay
 
 ![Lolin Pinout](https://www.theengineeringprojects.com/wp-content/uploads/2018/10/Introduction-to-NodeMCU-V3.png)
+
+Micropython installation: 
+
+https://docs.micropython.org/en/latest/esp8266/tutorial/intro.html
+
+
