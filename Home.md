@@ -33,3 +33,19 @@ and pressing Ctrl-C to enter REPL.
 Usefull command Crtl-a-x to exit and Crtl-E to enter REPL paste mode and Crtl-D to close it.
 
 ## Connect the board
+
+```python
+def do_connect():
+    import network
+    sta_if = network.WLAN(network.STA_IF)
+    if not sta_if.isconnected():
+        print('connecting to network...')
+        sta_if.active(True)
+        sta_if.connect('SSID', 'password')
+        while not sta_if.isconnected():
+            pass
+    print('network config:', sta_if.ifconfig())
+
+do_connect()
+
+```
