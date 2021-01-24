@@ -31,3 +31,5 @@ I connect to the board with
 and pressing Ctrl-C to enter REPL.
 
 Usefull command Crtl-a-x to exit and Crtl-E to enter REPL paste mode and Crtl-D to close it.
+
+## Connect the board
