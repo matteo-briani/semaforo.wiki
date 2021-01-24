@@ -20,3 +20,4 @@ Command to write the firmware
 ```
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20170108-v1.8.7.bin
 ```
+Remember to erase flash before. USING THE LAST esptool, which I donwload using pipenv, but of course you have to have access to ttyUSB as user, since using 'sudo' will not carry the virtual env. A lot of failing attempts were due to ubuntu version of esptool...
