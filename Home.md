@@ -16,8 +16,18 @@ Download the firmware image from TinyWeb project library, in order to have a RES
 
 https://github.com/belyalov/tinyweb
 
+
+
+
 Command to write the firmware
 ```
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20170108-v1.8.7.bin
 ```
 Remember to erase flash before. USING THE LAST esptool, which I donwload using pipenv, but of course you have to have access to ttyUSB as user, since using 'sudo' will not carry the virtual env. A lot of failing attempts were due to ubuntu version of esptool...
+
+
+I connect to the board with 
+```picocom /dev/ttyUSB0 -b 115200```
+and pressing Ctrl-C to enter REPL.
+
+Usefull command Crtl-a-x to exit and Crtl-E to enter REPL paste mode and Crtl-D to close it.
